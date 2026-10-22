@@ -15,7 +15,7 @@ Text, voice, face, posture and location signals fused into one decision pipeline
 [![Twilio](https://img.shields.io/badge/Twilio-Crisis_Escalation-F22F46?style=for-the-badge)](https://twilio.com)
 [![License](https://img.shields.io/badge/License-Research_Use-8B5CF6?style=for-the-badge)](#13-ethics-safety-and-limitations)
 
-Version 1.4 | Final Year Project | [github.com/aliasjad6536/healmatrix-ai](https://github.com/aliasjad6536/healmatrix-ai)
+Version 1.4 | Final Year Project 
 
 </div>
 
@@ -760,14 +760,14 @@ Key technologies and papers to cite in your report:
 Suggested citation:
 
 ```
-Asjad, A. HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
-Support System. Final Year Project, 2026. https://github.com/aliasjad6536/healmatrix-ai
+Abdullah Imran ,  HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
+Support System. Final Year Project, 2026.
 ```
 
 ---
 
 <div align="center">
 
-Built by [aliasjad6536](https://github.com/aliasjad6536). Research use only. Not a medical device.
+Built by Abdullah Imran .  Research use only. Not a medical device.
 
 </div>
