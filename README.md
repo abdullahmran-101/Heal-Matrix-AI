@@ -738,26 +738,6 @@ Example markdown once files exist:
 
 ```markdown
 ![Chat tab](docs/images/chat.png)
-```
-
-A short screen recording (GIF or linked video) of one full flow from input to reply is strongly recommended.
-
----
-
-## 16. References and Citation
-
-Key technologies and papers to cite in your report:
-
-- Liu et al., RoBERTa: A Robustly Optimized BERT Pretraining Approach (2019)
-- Radford et al., Robust Speech Recognition via Large-Scale Weak Supervision (Whisper, 2022)
-- He et al., Mask R-CNN (2017), basis of KeypointRCNN
-- Lin et al., Microsoft COCO: Common Objects in Context (2014), keypoint definitions
-- Xiao et al., C-Pack: Packaged Resources To Advance General Chinese Embedding (BGE, 2023)
-- Johnson, Douze, Jegou, Billion-scale similarity search with GPUs (FAISS, 2017)
-- Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)
-- Beck, Cognitive Behavior Therapy: Basics and Beyond; Linehan, DBT Skills Training Manual; Hayes et al., Acceptance and Commitment Therapy
-
-Suggested citation:
 
 ```
 Abdullah Imran ,  HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
