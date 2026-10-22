@@ -740,6 +740,7 @@ Example markdown once files exist:
 ![Chat tab](docs/images/chat.png)
 
 ```
+```
 Abdullah Imran ,  HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
 Support System. Final Year Project, 2026.
 ```
