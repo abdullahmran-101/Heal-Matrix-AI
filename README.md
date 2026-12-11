@@ -1,5 +1,8 @@
 <div align="center">
 
+<img width="2400" height="680" alt="banner" src="https://github.com/user-attachments/assets/ec9ced71-88b3-4368-b63f-085e7f8211f5" />
+
+
 # HealMatrix AI
 
 ### A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health Support System
@@ -108,6 +111,11 @@ Secondary motivations:
 
 ## 4. Feature Overview
 
+<div align="center">
+
+
+</div>
+
 | Feature | Description | Primary technology |
 |---|---|---|
 | Multimodal input | Text, microphone audio, face image, posture image, location string | Gradio |
@@ -129,6 +137,10 @@ Secondary motivations:
 ---
 
 ## 5. System Architecture
+
+<div align="center">
+<img width="1170" height="668" alt="Screenshot 2026-12-11 162505" src="https://github.com/user-attachments/assets/d071d1f4-61fa-47d1-b64e-6efb6cc6a495" />
+</div>
 
 ### 5.1 Design principles
 
@@ -209,6 +221,12 @@ The critical safety path is `6.0 -> 11.0 -> Emergency contact`. It does not pass
 ---
 
 ## 6. End-to-End Workflow
+
+<div align="center">
+
+<img width="1167" height="575" alt="Screenshot 2026-12-11 162447" src="https://github.com/user-attachments/assets/6f5217ef-1aa2-4a1a-94cf-5d5aeaf43556" />
+
+</div>
 
 ### 6.1 Single-turn sequence
 
@@ -721,6 +739,12 @@ HealMatrix AI is a student research prototype. It must not be presented as a dia
 ---
 
 ## 15. Screenshots and Demo
+
+<div align="center">
+
+<img src="docs/images/demo.svg" alt="Demo of one multimodal turn" width="100%"/>
+
+</div>
 
 Place images in `docs/images/` and reference them here. Suggested set:
 
