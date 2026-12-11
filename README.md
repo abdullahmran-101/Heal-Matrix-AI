@@ -113,6 +113,7 @@ Secondary motivations:
 
 <div align="center">
 
+<img width="2560" height="2048" alt="frontend" src="https://github.com/user-attachments/assets/a9719ceb-498e-4a82-a55a-826a6ef17ac7" />
 
 </div>
 
@@ -741,29 +742,12 @@ HealMatrix AI is a student research prototype. It must not be presented as a dia
 ## 15. Screenshots and Demo
 
 <div align="center">
-
-<img src="docs/images/demo.svg" alt="Demo of one multimodal turn" width="100%"/>
+<img width="769" height="483" alt="Screenshot 2026-12-11 162648" src="https://github.com/user-attachments/assets/0597fd48-74bb-4fe3-b804-739b64f05960" />
 
 </div>
+<img width="2560" height="2048" alt="frontend" src="https://github.com/user-attachments/assets/2752a806-1ae5-4ae1-860f-8b003ac22265" />
+<img width="2560" height="2048" alt="frontend" src="https://github.com/user-attachments/assets/8fee0a71-44a6-459f-b12b-c786ea274d37" />
 
-Place images in `docs/images/` and reference them here. Suggested set:
-
-| Image | Filename | What it shows |
-|---|---|---|
-| Chat tab | `docs/images/chat.png` | Reply with decision badge |
-| Voice tab | `docs/images/voice.png` | Transcript and audio reply |
-| Face emotion | `docs/images/emotion.png` | Detected emotion with confidence |
-| Posture | `docs/images/pose.png` | Keypoint overlay |
-| Therapist finder | `docs/images/therapist.png` | Map results |
-| Dashboard | `docs/images/dashboard.png` | Emotion trends and alert counts |
-| Escalation | `docs/images/escalation.png` | Twilio sandbox message (redact numbers) |
-
-Example markdown once files exist:
-
-```markdown
-![Chat tab](docs/images/chat.png)
-
-```
 ```
 Abdullah Imran ,  HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
 Support System. Final Year Project, 2026.
