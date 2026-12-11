@@ -745,9 +745,6 @@ HealMatrix AI is a student research prototype. It must not be presented as a dia
 <img width="769" height="483" alt="Screenshot 2026-12-11 162648" src="https://github.com/user-attachments/assets/0597fd48-74bb-4fe3-b804-739b64f05960" />
 
 </div>
-<img width="2560" height="2048" alt="frontend" src="https://github.com/user-attachments/assets/2752a806-1ae5-4ae1-860f-8b003ac22265" />
-<img width="2560" height="2048" alt="frontend" src="https://github.com/user-attachments/assets/8fee0a71-44a6-459f-b12b-c786ea274d37" />
-
 ```
 Abdullah Imran ,  HealMatrix AI: A Multimodal, Retrieval-Grounded, Crisis-Aware Mental Health
 Support System. Final Year Project, 2026.
